@@ -4,8 +4,8 @@ go 1.26.11
 
 require (
 	code.cloudfoundry.org/brokerapi/v13 v13.0.25
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21
-	code.cloudfoundry.org/lager/v3 v3.96.0
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641
+	code.cloudfoundry.org/lager/v3 v3.97.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.12.2
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
